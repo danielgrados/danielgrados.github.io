@@ -1,7 +1,7 @@
 ---
 title: "Bayesian Statistics"
 collection: teaching
-type: "Master course"
+type: "Course"
 permalink: /teaching/bayesian-statistics
 venue: "UNI"
 date: 2026-01-01
