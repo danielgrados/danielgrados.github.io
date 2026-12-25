@@ -1,1 +1,17 @@
+---
+title: "Bayesian Statistics"
+collection: teaching
+type: "Master course"
+permalink: /teaching/bayesian-statistics
+venue: "UNI"
+date: 2026-01-01
+location: "Lima, Peru"
+---
 
+Bayesian Statistics
+
+Fundamentals and computational methods for Bayesian inference, including MCMC, Metropolis-Hastings, and Gibbs sampling.
+
+### Chapters and course materials
+
+* **Chapter 5: MCMC, Metropolis-Hastings & Gibbs** — [Slides (PDF)](/files/bayesian-statistics/S5_MCMC_Metropolis_Hastings.pdf)
